@@ -6,7 +6,7 @@
 
 | Project                                                           | What it is                                                                                                       |
 | ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| [**yuga**](https://github.com/igan-project/yuga)                   | The Day.js API on native `Temporal`, with time zones and every `Intl` locale built in. [Docs](https://yuga.igan.dev) · [Playground](https://yuga.igan.dev/playground/) |
+| [**yuga**](https://github.com/igan-project/yuga)                   | A modern date and time API on native `Temporal`, drawing on Day.js, Luxon, date-fns and rrule, with time zones and every `Intl` locale built in. [Docs](https://yuga.igan.dev) · [Playground](https://yuga.igan.dev/playground/) |
 | [**vitest-report**](https://github.com/igan-project/vitest-report) | The Vitest reporter behind every igan library's public test, benchmark and bundle-size report. [Live](https://vitest.igan.dev) |
 | [**atmospherics**](https://github.com/igan-project/atmospherics)   | igan's brand, shared theme and sites.                                                                            |
 
