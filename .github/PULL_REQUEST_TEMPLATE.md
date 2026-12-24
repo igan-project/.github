@@ -10,4 +10,4 @@
 - [ ] Tests cover the change (against Day.js, Moment.js or Temporal where it applies)
 - [ ] A changeset, if users see the change (`pnpm changeset`)
 - [ ] Size and speed: the `pnpm size` change, and a before/after benchmark for hot paths
-- [ ] Docs updated (README, `docs/dayjs-parity.md` for differences from Day.js)
+- [ ] Docs updated (README, [the parity page](https://yuga.igan.dev/about/dayjs-parity/) for differences from Day.js)
