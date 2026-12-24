@@ -12,4 +12,4 @@ Fixes go into the latest release of each package. The packages are before 1.0, s
 
 ## Scope
 
-Vulnerabilities in the published packages (`yugajs`, `@igan/vitest-report`). Issues in development-only dependencies are handled as regular updates, open an issue or a pull request for those.
+Vulnerabilities in the published packages (`yugajs`, `@igan/vitest-report`). `porajs` and `hidori` are empty placeholders on npm until their first release, and are covered from then on. Issues in development-only dependencies are handled as regular updates, open an issue or a pull request for those.
