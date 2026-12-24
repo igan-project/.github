@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://igan.dev"><img width="850" height="250" alt="igan" src="https://raw.githubusercontent.com/igan-project/atmospherics/main/brand/logo/igan-banner.svg" /></a>
+  <a href="https://igan.dev"><img src="https://raw.githubusercontent.com/igan-project/atmospherics/main/brand/banners/igan.png" alt="igan: libraries for dates, times and the schedules built on them" width="100%" /></a>
 </p>
 
 <p align="center">Open-source libraries for dates, times and the schedules built on them.</p>
