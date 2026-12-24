@@ -1,6 +1,6 @@
 # Contributing to igan
 
-Thanks for helping. igan is a set of libraries for calendars and scheduling: [yugajs](https://github.com/igan-project/yuga), [@igan/vitest-report](https://github.com/igan-project/vitest-report) and the shared design in [atmospherics](https://github.com/igan-project/atmospherics).
+Thanks for helping. igan is a set of libraries for calendars and scheduling: [yugajs](https://github.com/igan-project/yuga), [@igan/vitest-report](https://github.com/igan-project/vitest-report) and the shared design in [atmospherics](https://github.com/igan-project/atmospherics). [pora](https://pora.igan.dev/plan/) and [hidori](https://hidori.igan.dev/plan/) are still being planned and have no code yet.
 
 ## Before you start
 
